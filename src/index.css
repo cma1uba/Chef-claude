@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fafaf8;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 110px;
+    background-color: #fff;
+    margin-bottom: 40px;
+}
+
+header > img {
+    width: 43px;
+    height: 52px;
+}
+
+header > h1 {
+    font-size: 2rem;
+    font-weight: 500;
+}
